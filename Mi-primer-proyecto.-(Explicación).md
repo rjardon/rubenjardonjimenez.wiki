@@ -1,0 +1,1 @@
+El primer proyecto que voy a subir, se trata de una matriz para subir el número de alumnos que hay cada día y cada hora en un colegio. Lo empecé a crear en clase de programación a raíz de una tarea.
